@@ -25,7 +25,7 @@ async function add() {
       value: value.value,
       isCompleted: false
     }
-  })
+  })ddd
 
   getList()
 }
